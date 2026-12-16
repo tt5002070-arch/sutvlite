@@ -162,9 +162,10 @@ object MiguApi {
                 "ClientId" to clientId
             )
 
-            if (pid != "641886683" && pid != "641886773") {
-                headers["appCode"] = "miguvideo_default_android"
-            }
+            // if (pid != "641886683" && pid != "641886773") {
+            //     headers["appCode"] = "miguvideo_default_android"
+            // }
+            // 不附带 appCode：咪咕已拉黑旧版 AppVersion + appCode=miguvideo_default_android（BLACK_APP_OR_TERMINAL）
 
             val str = timestamp + pid + appVersion.substring(0, 8)
             val md5Hash = md5(str)
